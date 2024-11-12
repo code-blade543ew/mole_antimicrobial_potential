@@ -2,6 +2,7 @@
 title: "08.compare_mce_maier"
 output: github_document
 date: "2024-10-02"
+author: Roberto Olayo Alarcon
 ---  
   
 In this file we prepare the final figures from the data analysed in `08.compare_mce_maier.ipynb`. 
@@ -364,7 +365,7 @@ similarity.chosen <- ggplot(mol.similarity, aes(x=similarity_ranking, y=tanimoto
   labs(x="Ranking of training set compounds",
        y="Tanimoto similarity",
        fill = "Similarity category")
-
+similarity.chosen
 
 ggsave(plot=similarity.chosen, filename = "../data/08.compare_mce_maier/similarity_to_maier.png",
        dpi = 300, width = 21, height = 12.5, units="cm")
@@ -400,5 +401,11 @@ mol.similarity %>%
   
   
 
+```
+
+## Session Info:
+
+```{r}
+sessionInfo()
 ```
 
